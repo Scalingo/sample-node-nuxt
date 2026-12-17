@@ -13,13 +13,13 @@
     "generate": "nuxt generate"
   },
   "dependencies": {
-    "glob": "^15.0.2",
+    "glob": "^15.0.3",
     "minimatch": "^11.0.13",
     "nuxt": "^4.7.0"
   },
   "resolutions": {
     "minimatch": "^11.0.13",
-    "glob": "^15.0.2",
+    "glob": "^15.0.3",
     "tar": "^8.1.0"
   },
   "devDependencies": {
