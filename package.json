@@ -14,11 +14,11 @@
   },
   "dependencies": {
     "glob": "^15.0.9",
-    "minimatch": "^11.0.13",
+    "minimatch": "^11.0.20",
     "nuxt": "^4.7.0"
   },
   "resolutions": {
-    "minimatch": "^11.0.13",
+    "minimatch": "^11.0.20",
     "glob": "^15.0.9",
     "tar": "^8.1.0"
   },
